@@ -32,7 +32,7 @@ public sealed partial class MainWindow : Window
     {
         // Maak kleuren die het invoerveld gebruikt bij muisbeweging.
         var backgroundBrush = new Microsoft.UI.Xaml.Media.SolidColorBrush(
-            Microsoft.UI.ColorHelper.FromArgb(255, 248, 250, 252));
+            Microsoft.UI.ColorHelper.FromArgb(255, 248, 250, 255));
         var borderBrush = new Microsoft.UI.Xaml.Media.SolidColorBrush(
             Microsoft.UI.ColorHelper.FromArgb(255, 203, 213, 225));
         var foregroundBrush = new Microsoft.UI.Xaml.Media.SolidColorBrush(
